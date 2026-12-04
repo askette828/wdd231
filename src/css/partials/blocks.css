@@ -1,0 +1,33 @@
+/* Park Hero Banner */
+.hero-banner {
+  position: relative;
+  width: 100%;
+}
+
+.hero-banner img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.hero-banner__content {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  color: var(--bs-white);
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+.hero-banner__title {
+  margin: 0;
+  font-size: 2.2rem;
+  font-weight: normal;
+  line-height: 1.1;
+}
+
+.hero-banner_subtitle {
+  margin: 0;
+  font-size: 0.85rem;
+  display: flex;
+  flex-direction: column;
+}

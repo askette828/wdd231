@@ -22,6 +22,16 @@ export async function getParkData(parkCode = "yell") {
   return parkData.data[0];
 }
 
+export async function getParkAlerts(parkCode) {
+  const alertData = await getJson(`alerts?parkCode=${parkCode}`);
+  return alertData.data;
+}
+
+export async function getVisitorCenterData(parkCode) {
+  const centerData = await getJson(`visitorcenters?parkCode=${parkCode}`);
+  return centerData.data;
+}
+
 const parkInfoLinks = [
   {
     name: "Current Conditions",

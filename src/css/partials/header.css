@@ -1,0 +1,67 @@
+/* Global Header (NPS Bar) */
+.global-header {
+  background-color: var(--bs-black);
+  color: var(--bs-white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 1rem;
+}
+
+.site-title {
+  display: flex;
+  align-items: center;
+  color: var(--bs-white) !important;
+  text-decoration: none;
+}
+
+.site-title > span {
+  font-size: 1rem;
+  margin-left: 0.3em;
+  font-weight: bold;
+}
+
+.global-header__right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.global-header__right a,
+.global-header__right button {
+  color: var(--bs-white);
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  padding: 0;
+}
+
+/* Park Navigation Bar */
+.park-nav {
+  background-color: var(--bs-black);
+}
+
+.park-nav ul {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0.6rem 0;
+}
+
+.park-nav a {
+  color: var(--bs-white) !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  font-size: 0.75rem;
+  gap: 0.2rem;
+}

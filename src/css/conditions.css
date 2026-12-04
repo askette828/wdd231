@@ -1,0 +1,45 @@
+.alerts ul {
+  list-style: none;
+  padding: 0;
+}
+
+.alert {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1rem 0;
+  border-bottom: 1px solid #ccc;
+}
+
+.alert .icon {
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+}
+
+details {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+}
+
+details summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.visitor ul,
+.activities ul {
+  list-style: none;
+  padding: 0;
+}
+
+.visitor li {
+  padding: 1rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.visitor li:last-child {
+  border-bottom: none;
+}
