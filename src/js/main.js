@@ -1,6 +1,9 @@
 import "../css/style.css";
 import "../css/home.css";
 import { getParkData } from './parkService.mjs';
+import { enableNavigation } from "./navigation.js";
+
+enableNavigation();
 
 async function init() {
   const parkData = await getParkData();

@@ -28,9 +28,21 @@
         </a>
         <div class="global-header__right">
           <a class="search-icon" href="#park-footer"><svg class="icon" role="presentation" focusable="false"><use xlink:href="/images/sprite.symbol.svg#search"></use></svg><span class="visually-hidden">Search</span></a>
-          <button id="global-nav-toggle"><svg class="icon" role="presentation" focusable="false"><use xlink:href="/images/sprite.symbol.svg#menu"></use></svg><span class="visually-hidden">Open</span> MENU</button>
+          <button id="global-nav-toggle" class="global-nav__toggle" aria-expanded="false" aria-label="Open Menu">
+            <span class="global-nav__toggle--closed"><svg class="icon" role="presentation" focusable="false"><use xlink:href="/images/sprite.symbol.svg#menu"></use></svg><span class="visually-hidden">Open</span> MENU</span>
+            <span class="global-nav__toggle--open"><svg class="icon" role="presentation" focusable="false"><use xlink:href="/images/sprite.symbol.svg#close"></use></svg><span class="visually-hidden">Close</span> CLOSE</span>
+          </button>
         </div>
       </section>
+      <nav class="global-nav" aria-label="Global navigation">
+        <h2 class="global-nav__section-heading">Explore the National Park Service</h2>
+        <ul class="global-nav__list">
+          <li><a href="#">Plan Your Visit</a></li>
+          <li><a href="#">Learn &amp; Explore</a></li>
+          <li><a href="#">Get Involved</a></li>
+          <li><a href="#">Search</a></li>
+        </ul>
+      </nav>
       <section id="park-header">
         <div class="hero-banner">
           <img src="https://www.nps.gov/common/uploads/structured_data/3C7D5920-1DD8-B71B-0B83F012ED802CEA.jpg" alt="Yellowstone National Park" />

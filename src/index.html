@@ -54,14 +54,32 @@
             </svg>
             <span class="visually-hidden">Search</span>
           </a>
-          <button id="global-nav-toggle">
-            <svg class="icon" role="presentation" focusable="false">
-              <use xlink:href="/images/sprite.symbol.svg#menu"></use>
-            </svg>
-            <span class="visually-hidden">Open</span> MENU
+          <button id="global-nav-toggle" class="global-nav__toggle" aria-expanded="false" aria-label="Open Menu">
+            <span class="global-nav__toggle--closed">
+              <svg class="icon" role="presentation" focusable="false">
+                <use xlink:href="/images/sprite.symbol.svg#menu"></use>
+              </svg>
+              <span class="visually-hidden">Open</span> MENU
+            </span>
+            <span class="global-nav__toggle--open">
+              <svg class="icon" role="presentation" focusable="false">
+                <use xlink:href="/images/sprite.symbol.svg#close"></use>
+              </svg>
+              <span class="visually-hidden">Close</span> CLOSE
+            </span>
           </button>
         </div>
       </section>
+
+      <nav class="global-nav" aria-label="Global navigation">
+        <h2 class="global-nav__section-heading">Explore the National Park Service</h2>
+        <ul class="global-nav__list">
+          <li><a href="#">Plan Your Visit</a></li>
+          <li><a href="#">Learn &amp; Explore</a></li>
+          <li><a href="#">Get Involved</a></li>
+          <li><a href="#">Search</a></li>
+        </ul>
+      </nav>
 
       <!-- Park Specific Header & Banner -->
       <section id="park-header">
