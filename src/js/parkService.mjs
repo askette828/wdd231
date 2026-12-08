@@ -32,6 +32,11 @@ export async function getVisitorCenterData(parkCode) {
   return centerData.data;
 }
 
+export async function getParkVisitorCenterDetails(id) {
+  const centerData = await getJson(`visitorcenters?id=${encodeURIComponent(id)}`);
+  return centerData.data[0];
+}
+
 const parkInfoLinks = [
   {
     name: "Current Conditions",

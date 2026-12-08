@@ -1,4 +1,7 @@
+import { enableNavigation } from "./navigation.mjs";
+
 export default function setHeaderFooter(parkData) {
+  enableNavigation();
   const disclaimerAnchor = document.querySelector(".disclaimer a");
   if (disclaimerAnchor) {
     disclaimerAnchor.href = parkData.url;
