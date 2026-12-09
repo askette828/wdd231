@@ -3,6 +3,9 @@ import "../css/conditions.css";
 import { getParkData, getParkAlerts, getVisitorCenterData } from "./parkService.mjs";
 import { alertTemplate, visitorCenterTemplate, activityTemplate } from "./templates.mjs";
 import setHeaderFooter from "./setHeaderFooter.mjs";
+import { fixAssetPaths } from "./navigation.mjs";
+
+fixAssetPaths();
 
 function setAlerts(alerts) {
   const alertsContainer = document.querySelector(".alerts > ul");

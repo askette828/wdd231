@@ -1,3 +1,11 @@
+export function fixAssetPaths() {
+  const basePath = import.meta.env.BASE_URL;
+  document.querySelectorAll("use[xlink\\:href^=\"/images/\"]").forEach((icon) => {
+    const path = icon.getAttribute("xlink:href");
+    icon.setAttribute("xlink:href", `${basePath}${path.slice(1)}`);
+  });
+}
+
 function setMainNavigation(menuButton, globalNav) {
   menuButton.addEventListener("click", () => {
     const isOpen = globalNav.classList.toggle("show");

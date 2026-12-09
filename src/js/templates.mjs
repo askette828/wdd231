@@ -62,7 +62,7 @@ export function visitorCenterOverviewTemplate(center) {
 
 export function detailsTemplate(id, icon, summary, content) {
   return `<details name="vc-details" id="${id}">
-    <summary><svg class="icon" role="presentation" focusable="false"><use xlink:href="/images/sprite.symbol.svg#${icon}"></use></svg>${summary}</summary>
+    <summary><svg class="icon" role="presentation" focusable="false"><use xlink:href="${spritePath}#${icon}"></use></svg>${summary}</summary>
     ${content}
   </details>`;
 }
